@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>วันนี้รู้สึกยังไง</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="center">
+
+<button class="musicBtn" onclick="toggleMusic()">🎵</button>
+
+<div class="card">
+  <h2>วันนี้พี่รู้สึกยังไง 😊</h2>
+
+  <div class="mood">
+    <button onclick="showSupport('โอเค')">😊 โอเค</button>
+    <button onclick="showSupport('เหนื่อย')">😴 เหนื่อย</button>
+    <button onclick="showSupport('เครียด')">😣 เครียด</button>
+    <button onclick="goGame()">🥰 มีความสุข</button>
+  </div>
+</div>
+
+<!-- กล่องให้กำลังใจ (ซ่อนอยู่ก่อน) -->
+<div id="supportBox" class="support hidden">
+  <div class="card">
+    <h3>🤍 เป็นให้กำลังใจนะ 🤍</h3>
+    <p id="supportText"></p>
+    <button onclick="closeSupport()">❌ ปิด</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
